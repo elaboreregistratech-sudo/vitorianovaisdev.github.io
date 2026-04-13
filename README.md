@@ -1,38 +1,45 @@
 # Vitória Novais Portfolio
 
-Portfólio pessoal desenvolvido para apresentar posicionamento profissional, stack, projetos em destaque e contexto de atuação em legal tech, automação de cartórios, APIs e sistemas web.
+Portfólio profissional desenvolvido para apresentar projetos, stack, posicionamento técnico e contexto de atuação em legal tech, automação de processos, APIs e sistemas web.
 
-## Visão geral
-Este projeto foi pensado para funcionar como site pessoal no GitHub Pages, reunindo uma narrativa profissional consistente com foco em tecnologia aplicada a operações documentais, fluxos cartorários e sistemas internos.
+## Sobre o projeto
+Este projeto representa minha presença profissional na web e foi estruturado para consolidar uma narrativa técnica orientada à construção de soluções para fluxos documentais, operações cartorárias, sistemas internos e automação de processos.
 
-## Seções do site
-- Apresentação profissional
-- Resumo de posicionamento
-- Projetos em destaque
-- Stack principal
-- Diferenciais do perfil
-- Contato
+O objetivo é reunir, em uma interface clara e funcional, os principais elementos do meu posicionamento como desenvolvedora full stack: visão de produto, capacidade de execução, entendimento de operação e construção de soluções com aderência ao negócio.
 
-## Projetos apresentados
-- cartorio-workflow-api
-- document-validator-system
-- cartorio-dashboard
+## Destaques
+- Posicionamento profissional em Full Stack e Legal Tech
+- Apresentação de projetos com foco em automação e fluxos documentais
+- Estrutura voltada à clareza, leitura executiva e navegação objetiva
+- Portfólio alinhado a contextos de sistemas internos, APIs e operações críticas
 
-## Tecnologias
+## Projetos em destaque
+- **cartorio-workflow-api**  
+  API para gestão de protocolos, usuários, documentos e etapas operacionais.
+
+- **document-validator-system**  
+  Sistema de validação documental com regras de negócio, autenticação e trilha de auditoria.
+
+- **cartorio-dashboard**  
+  Dashboard para monitoramento de produtividade, pendências, SLA e indicadores operacionais.
+
+## Stack
 - HTML
 - CSS
 - JavaScript
 
-## Como publicar no GitHub Pages
-1. Crie um repositório com o nome `SEU-USUARIO.github.io`
-2. Envie os arquivos do projeto
-3. Vá em **Settings > Pages**
-4. Em **Build and deployment**, selecione **Deploy from a branch**
-5. Escolha a branch **main** e a pasta **/(root)**
-6. Salve
+## Objetivo técnico
+Estruturar um portfólio web enxuto, responsivo e profissional, capaz de comunicar com clareza competências técnicas, contexto de negócio e capacidade de desenvolvimento aplicado a cenários com alta exigência operacional.
 
-## Ajustes recomendados antes de publicar
-- Trocar o link do GitHub no site pelo seu perfil real
-- Adicionar os links reais dos três projetos
-- Inserir portfólio, currículo em PDF e eventual demo de projetos
-- Ajustar títulos e contatos finais se desejar
+## Posicionamento
+Este portfólio foi concebido para reforçar uma atuação em desenvolvimento full stack com foco em:
+- automação de processos
+- legal tech
+- sistemas internos
+- APIs e integrações
+- fluxos documentais e operações cartorárias
+
+## Contato
+- GitHub: [github.com/vitorianovaisdev](https://github.com/vitorianovaisdev)
+- LinkedIn: [linkedin.com/in/vitória-novais-7161353b3](https://www.linkedin.com/in/vitória-novais-7161353b3)
+- E-mail: elaboreregistratech@gmail.com
