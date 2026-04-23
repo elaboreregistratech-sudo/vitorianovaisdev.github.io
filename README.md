@@ -1,45 +1,16 @@
-# Vitória Novais Portfolio
+# React + Vite
 
-Portfólio profissional desenvolvido para apresentar projetos, stack, posicionamento técnico e contexto de atuação em legal tech, automação de processos, APIs e sistemas web.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## Sobre o projeto
-Este projeto representa minha presença profissional na web e foi estruturado para consolidar uma narrativa técnica orientada à construção de soluções para fluxos documentais, operações cartorárias, sistemas internos e automação de processos.
+Currently, two official plugins are available:
 
-O objetivo é reunir, em uma interface clara e funcional, os principais elementos do meu posicionamento como desenvolvedora full stack: visão de produto, capacidade de execução, entendimento de operação e construção de soluções com aderência ao negócio.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## Destaques
-- Posicionamento profissional em Full Stack e Legal Tech
-- Apresentação de projetos com foco em automação e fluxos documentais
-- Estrutura voltada à clareza, leitura executiva e navegação objetiva
-- Portfólio alinhado a contextos de sistemas internos, APIs e operações críticas
+## React Compiler
 
-## Projetos em destaque
-- **cartorio-workflow-api**  
-  API para gestão de protocolos, usuários, documentos e etapas operacionais.
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-- **document-validator-system**  
-  Sistema de validação documental com regras de negócio, autenticação e trilha de auditoria.
+## Expanding the ESLint configuration
 
-- **cartorio-dashboard**  
-  Dashboard para monitoramento de produtividade, pendências, SLA e indicadores operacionais.
-
-## Stack
-- HTML
-- CSS
-- JavaScript
-
-## Objetivo técnico
-Estruturar um portfólio web enxuto, responsivo e profissional, capaz de comunicar com clareza competências técnicas, contexto de negócio e capacidade de desenvolvimento aplicado a cenários com alta exigência operacional.
-
-## Posicionamento
-Este portfólio foi concebido para reforçar uma atuação em desenvolvimento full stack com foco em:
-- automação de processos
-- legal tech
-- sistemas internos
-- APIs e integrações
-- fluxos documentais e operações cartorárias
-
-## Contato
-- GitHub: [github.com/vitorianovaisdev](https://github.com/vitorianovaisdev)
-- LinkedIn: [linkedin.com/in/vitória-novais-7161353b3](https://www.linkedin.com/in/vitória-novais-7161353b3)
-- E-mail: elaboreregistratech@gmail.com
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
